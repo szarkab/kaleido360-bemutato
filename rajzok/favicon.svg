@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <!-- The Kaleido360 mark: a hexagon cut into six facets. Colours: the theme's accent (oklch 82% 0.15 80). -->
+  <g fill="#f7b83d">
+    <polygon points="12,12 12,2 20.66,7" />
+    <polygon points="12,12 20.66,7 20.66,17" opacity="0.5" />
+    <polygon points="12,12 20.66,17 12,22" />
+    <polygon points="12,12 12,22 3.34,17" opacity="0.5" />
+    <polygon points="12,12 3.34,17 3.34,7" />
+    <polygon points="12,12 3.34,7 12,2" opacity="0.5" />
+  </g>
+</svg>
